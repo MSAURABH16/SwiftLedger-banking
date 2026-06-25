@@ -1,0 +1,5 @@
+/SwiftLedger-frontend/.env
+/SwiftLedger-backend/.env
+/SwiftLedger-frontend/dist
+/SwiftLedger-frontend/node_modules
+/SwiftLedger-backend/node_modules
